@@ -1,0 +1,58 @@
+name: Rohlik banner monitor
+
+on:
+  schedule:
+    # GitHub cron je v UTC. 06:47 / 12:47 / 18:47 UTC
+    # = 07:47 / 13:47 / 19:47 v zimě (CET), 08:47 / 14:47 / 20:47 v létě (CEST)
+    - cron: "47 6 * * *"
+    - cron: "47 12 * * *"
+    - cron: "47 18 * * *"
+  workflow_dispatch:
+    inputs:
+      quick:
+        description: "Rychlý test (max 5 načtení na placement, nic se nezapíše)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: banner-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run monitor
+        run: |
+          if [ "${{ inputs.quick }}" = "true" ]; then
+            python monitor.py --quick --dry-run
+          else
+            python monitor.py
+          fi
+
+      - name: Commit data
+        if: always() && inputs.quick != true
+        run: |
+          git config user.name "banner-monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Žádná nová data."
+          else
+            git commit -m "data: běh $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
