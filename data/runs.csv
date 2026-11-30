@@ -1,0 +1,4 @@
+date,run_ts,run_slot,placement,samples,unique_banners,unique_brands_excl_house,house_share,status,saturated,errors,note
+2026-11-30,2026-11-30T16:21:49+01:00,odpoledne,homepage,23,15,13,0.000,ok,1,0,
+2026-11-30,2026-11-30T16:21:49+01:00,odpoledne,search_btf,15,8,0,1.000,fallback,1,0,
+2026-11-30,2026-11-30T16:21:49+01:00,odpoledne,cart_review,15,5,0,1.000,fallback,1,0,
