@@ -1,0 +1,14 @@
+# Privátní značky Rohlíku = tag "house" (z grafů konkurence se filtrují, ale logují se).
+# Jedna značka na řádek, přesně jak ji vrací pole "brand" v produktovém API (velikost písmen nevadí).
+Miil
+Dacello
+Pappudia
+Moddia
+Baby Moddia
+Kitchin
+Yutto
+Pauu
+Ubomi
+Lambini Bio
+Sutcha
+Fjoru
