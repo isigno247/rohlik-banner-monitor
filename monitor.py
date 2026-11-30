@@ -168,7 +168,9 @@ def fetch_search_btf() -> list[dict]:
 
 
 def fetch_cart_review() -> list[dict]:
-    return parse_cart_html(http_get("/objednavka/prehled-kosiku", as_json=False))
+    # JSON endpoint; HTML stránka košíku je z datacenter IP blokovaná Cloudflarem (403).
+    # parse_cart_html() zůstává jako záloha pro lokální běh.
+    return dedupe(find_banners(http_get("/api/v1/cart-review/banners")))
 
 
 FETCHERS = {"homepage": fetch_homepage, "search_btf": fetch_search_btf, "cart_review": fetch_cart_review}
