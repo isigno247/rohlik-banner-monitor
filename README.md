@@ -1,6 +1,6 @@
 # Rohlík banner monitor (MVP)
 
-Interní nástroj POS Media: 3× denně zjistí, které značky se zobrazují v RM display bannerech na Rohlik.cz, a zapíše to do CSV.
+Interní nástroj POS Media: 3× denně (ráno, poledne, večer) zjistí, které značky se zobrazují v RM display bannerech na Rohlik.cz, a zapíše to do CSV.
 
 | Placement | Co se stahuje |
 |---|---|
@@ -9,7 +9,7 @@ Interní nástroj POS Media: 3× denně zjistí, které značky se zobrazují v 
 | `cart_review` | Cart review banner (stačí prázdný anonymní košík) |
 | `recipe_detail` | Recipe detail banner (stejný pro všechny recepty) |
 
-Každé načtení je nový anonymní uživatel (Praha, bez cookies). Prohlížeč není potřeba, jde o běžné HTTP požadavky. Skript načítá placement opakovaně, dokud přestanou přibývat nové bannery (HP 20 až 100 načtení, ostatní 15 až 80).
+Každé načtení je nový anonymní uživatel (Praha, bez cookies). Prohlížeč není potřeba, jde o běžné HTTP požadavky. Skript načítá placement opakovaně, dokud přestanou přibývat nové bannery (HP 30 až 120 načtení, ostatní 15 až 80).
 
 ## Výstupy (`data/`)
 
@@ -51,7 +51,7 @@ Každé načtení je nový anonymní uživatel (Praha, bez cookies). Prohlíže�
 
 ## Časy běhů
 
-GitHub cron je v UTC: `06:47`, `12:47`, `18:47` UTC, tedy 7:47 / 13:47 / 19:47 v zimě a 8:47 / 14:47 / 20:47 v létě. GitHub může plánované běhy při vytížení o pár minut zpozdit.
+Workflow se spouští každou hodinu (GitHub plánované běhy zpožďuje i o 2 hodiny). Samotný sběr proběhne jednou v každém časovém okně (Praha): **ráno 7–11, poledne 12–16, večer 18–22**. Ostatní hodinové běhy se hned ukončí a nic nezapisují. Ruční spuštění (Run workflow) sbírá vždy, i mimo okno.
 Když všechny placementy selžou, workflow skončí chybou a GitHub ti pošle e-mail.
 
 ## Lokální spuštění
