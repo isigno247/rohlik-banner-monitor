@@ -7,6 +7,7 @@ Interní nástroj POS Media: 3× denně zjistí, které značky se zobrazují v 
 | `homepage` | Homepage banner |
 | `search_btf` | Search Result BTF banner (na hledaném výrazu nezáleží) |
 | `cart_review` | Cart review banner (stačí prázdný anonymní košík) |
+| `recipe_detail` | Recipe detail banner (stejný pro všechny recepty) |
 
 Každé načtení je nový anonymní uživatel (Praha, bez cookies). Prohlížeč není potřeba, jde o běžné HTTP požadavky. Skript načítá placement opakovaně, dokud přestanou přibývat nové bannery (HP 20 až 100 načtení, ostatní 15 až 80).
 
