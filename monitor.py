@@ -58,7 +58,7 @@ SEARCH_PARAMS = {
 
 # min/max = počet načtení na běh, patience = kolik načtení po sobě bez nového banneru => stop
 PLACEMENTS = {
-    "homepage": {"min": 20, "max": 100, "patience": 15},
+    "homepage": {"min": 30, "max": 120, "patience": 30},
     "search_btf": {"min": 15, "max": 80, "patience": 12},
     "cart_review": {"min": 15, "max": 80, "patience": 12},
     "recipe_detail": {"min": 15, "max": 80, "patience": 12},
@@ -347,17 +347,39 @@ def write_csv(path: Path, fields: list[str], rows: list[dict]):
         w.writerows(rows)
 
 
-def run_slot(dt: datetime) -> str:
-    return "rano" if dt.hour < 11 else ("odpoledne" if dt.hour < 17 else "vecer")
+# Časová okna (Europe/Prague, hodiny [od, do)). Workflow se spouští každou hodinu,
+# protože GitHub plánované běhy zpožďuje; v každém okně proběhne sběr jen jednou denně.
+WINDOWS = [("rano", 7, 11), ("poledne", 12, 16), ("vecer", 18, 22)]
+
+
+def run_slot(dt: datetime) -> str | None:
+    for name, start, end in WINDOWS:
+        if start <= dt.hour < end:
+            return name
+    return None
+
+
+def slot_done(date: str, slot: str) -> bool:
+    """True, když už dnes v tomto okně proběhl běh s daty (ok/fallback/empty)."""
+    return any(r.get("date") == date and r.get("run_slot") == slot and r.get("status") in ("ok", "fallback", "empty")
+               for r in read_csv(DATA_DIR / "runs.csv"))
 
 
 # --------------------------------------------------------------------------- main
-def run(placements: list[str], quick: bool = False, dry_run: bool = False,
-        fetchers=None, brand_fetcher=None, sleep=time.sleep) -> int:
+def run(placements: list[str], quick: bool = False, dry_run: bool = False, force: bool = False,
+        fetchers=None, brand_fetcher=None, sleep=time.sleep, now: datetime | None = None) -> int:
     fetchers = fetchers or FETCHERS
     brand_fetcher = brand_fetcher or fetch_brands
-    now = datetime.now(TZ).replace(microsecond=0)
+    now = (now or datetime.now(TZ)).replace(microsecond=0)
     run_ts, date, slot = now.isoformat(), now.date().isoformat(), run_slot(now)
+    if not force:
+        if slot is None:
+            print(f"{run_ts}: mimo časová okna {WINDOWS}, nic nespouštím.")
+            return 0
+        if slot_done(date, slot):
+            print(f"{run_ts}: okno '{slot}' už dnes proběhlo, nic nespouštím.")
+            return 0
+    slot = slot or "mimo_okno"
     house, overrides = load_house_brands(), load_overrides()
 
     catalog = {r["banner_id"]: r for r in read_csv(DATA_DIR / "banner_catalog.csv")}
@@ -478,12 +500,13 @@ def main():
     ap.add_argument("--placements", default=",".join(PLACEMENTS), help="čárkou oddělený seznam")
     ap.add_argument("--quick", action="store_true", help="rychlý test: max 5 načtení na placement")
     ap.add_argument("--dry-run", action="store_true", help="nic nezapisovat")
+    ap.add_argument("--force", action="store_true", help="spustit i mimo časové okno / když okno už proběhlo")
     a = ap.parse_args()
     names = [p.strip() for p in a.placements.split(",") if p.strip()]
     bad = [p for p in names if p not in PLACEMENTS]
     if bad:
         ap.error(f"neznámý placement: {bad}")
-    sys.exit(run(names, quick=a.quick, dry_run=a.dry_run))
+    sys.exit(run(names, quick=a.quick, dry_run=a.dry_run, force=a.force))
 
 
 if __name__ == "__main__":
