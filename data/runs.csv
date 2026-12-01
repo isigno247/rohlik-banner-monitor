@@ -5,3 +5,7 @@ date,run_ts,run_slot,placement,samples,unique_banners,unique_brands_excl_house,h
 2026-12-01,2026-12-01T09:45:07+01:00,rano,homepage,20,6,6,0.000,ok,1,0,
 2026-12-01,2026-12-01T09:45:07+01:00,rano,search_btf,15,5,0,1.000,fallback,1,0,
 2026-12-01,2026-12-01T09:45:07+01:00,rano,cart_review,15,4,0,1.000,fallback,1,0,
+2026-12-01,2026-12-01T09:53:39+01:00,rano,homepage,20,4,4,0.000,ok,1,0,
+2026-12-01,2026-12-01T09:53:39+01:00,rano,search_btf,15,5,0,1.000,fallback,1,0,
+2026-12-01,2026-12-01T09:53:39+01:00,rano,cart_review,15,3,0,1.000,fallback,1,0,
+2026-12-01,2026-12-01T09:53:39+01:00,rano,recipe_detail,15,3,1,0.000,ok,1,0,
