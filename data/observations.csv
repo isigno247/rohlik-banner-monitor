@@ -27,3 +27,18 @@ date,run_ts,run_slot,placement,banner_id,brand,advertiser_class,click_type,forma
 2026-11-30,2026-11-30T16:21:49+01:00,odpoledne,cart_review,72096,Kitchin,house,product_page,static,0,15,4,15,1.000,fallback
 2026-11-30,2026-11-30T16:21:49+01:00,odpoledne,cart_review,80967,Kitchin,house,product_page,static,0,9,0,15,0.600,fallback
 2026-11-30,2026-11-30T16:21:49+01:00,odpoledne,cart_review,80701,Yutto,house,product_page,static,0,6,0,15,0.400,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,homepage,79988,AEG,non-endemic,external,static,0,11,4,20,0.550,ok
+2026-12-01,2026-12-01T09:45:07+01:00,rano,homepage,79723,Actimel,endemic,product_page,static,0,15,6,20,0.750,ok
+2026-12-01,2026-12-01T09:45:07+01:00,rano,homepage,81114,Živina,endemic,microsite,static,0,16,2,20,0.800,ok
+2026-12-01,2026-12-01T09:45:07+01:00,rano,homepage,79966,Visa,non-endemic,external,static,1,12,2,20,0.600,ok
+2026-12-01,2026-12-01T09:45:07+01:00,rano,homepage,81231,Linteo,endemic,product,static,0,13,3,20,0.650,ok
+2026-12-01,2026-12-01T09:45:07+01:00,rano,homepage,79434,Pilsner Urquell,endemic,product_page,static,0,13,3,20,0.650,ok
+2026-12-01,2026-12-01T09:45:07+01:00,rano,search_btf,74161,Yutto,house,product_page,static,0,15,4,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,search_btf,72340,Kitchin,house,product,static,0,15,7,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,search_btf,75210,Pappudia,house,product_page,static,0,15,4,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,search_btf,62245,Miil,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,search_btf,61529,Miil,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,cart_review,74163,Yutto,house,product_page,static,0,15,6,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,cart_review,72096,Kitchin,house,product_page,static,0,15,3,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,cart_review,73309,Yutto,house,product_page,static,0,15,6,15,1.000,fallback
+2026-12-01,2026-12-01T09:45:07+01:00,rano,cart_review,80967,Kitchin,house,product_page,static,0,15,0,15,1.000,fallback
