@@ -6,6 +6,7 @@ Sleduje, které značky se zobrazují v RM display bannerech na Rohlik.cz:
   - homepage     Homepage banner
   - search_btf   Search Result BTF banner (na keywordu nezáleží)
   - cart_review  Cart review banner (funguje i s prázdným anonymním košíkem)
+  - recipe_detail Recipe detail banner (stejný pro všechny recepty)
 
 Každé volání je nový anonymní uživatel (bez cookies). Vzorkuje se adaptivně:
 volá se, dokud přestanou přibývat nové bannery (saturace), v mezích min/max.
@@ -60,6 +61,7 @@ PLACEMENTS = {
     "homepage": {"min": 20, "max": 100, "patience": 15},
     "search_btf": {"min": 15, "max": 80, "patience": 12},
     "cart_review": {"min": 15, "max": 80, "patience": 12},
+    "recipe_detail": {"min": 15, "max": 80, "patience": 12},
 }
 DELAY_SECONDS = (0.6, 1.6)
 FALLBACK_RETRY_WAIT = 120  # s; když běh vrátí 100 % house, jednou se zopakuje
@@ -173,7 +175,17 @@ def fetch_cart_review() -> list[dict]:
     return dedupe(find_banners(http_get("/api/v1/cart-review/banners")))
 
 
-FETCHERS = {"homepage": fetch_homepage, "search_btf": fetch_search_btf, "cart_review": fetch_cart_review}
+def fetch_recipe_detail() -> list[dict]:
+    # Recipe detail banner nezávisí na konkrétním receptu (queryKey bez id receptu).
+    return dedupe(find_banners(http_get("/api/v1/recipe-detail-banners")))
+
+
+FETCHERS = {
+    "homepage": fetch_homepage,
+    "search_btf": fetch_search_btf,
+    "cart_review": fetch_cart_review,
+    "recipe_detail": fetch_recipe_detail,
+}
 
 
 def normalize(b: dict) -> dict:
