@@ -21,6 +21,8 @@ Každé načtení je nový anonymní uživatel (Praha, bez cookies). Prohlíže�
 
 **advertiser_class:** `house` (privátní značky Rohlíku), `endemic` (banner vede na produkty prodávané na Rohlíku), `near-endemic` (jen ručně přes overrides), `non-endemic` (externí odkaz), `unknown` (microsite bez produktů, doplnit ručně).
 
+Externí odkaz na doménu známé značky (např. `milka.cz`, když Milku už známe z produktů) se počítá jako `endemic`, ostatní externí domény jako `non-endemic`. Automaticky odvozené třídy u externích odkazů a microsite bez produktů ukazuje dashboard v tabulce **K ověření**. Opravu stačí zapsat do `config/overrides.csv`.
+
 **status v runs.csv:**
 - `ok`: normální běh
 - `fallback`: 100 % house ads i po opakování za 2 minuty. Data z takového běhu nebrat jako „žádná konkurence“.
@@ -51,8 +53,16 @@ Každé načtení je nový anonymní uživatel (Praha, bez cookies). Prohlíže�
 
 ## Časy běhů
 
-Workflow se spouští každou hodinu (GitHub plánované běhy zpožďuje i o 2 hodiny). Samotný sběr proběhne jednou v každém časovém okně (Praha): **ráno 7–11, poledne 12–16, večer 18–22**. Ostatní hodinové běhy se hned ukončí a nic nezapisují. Ruční spuštění (Run workflow) sbírá vždy, i mimo okno.
-Když všechny placementy selžou, workflow skončí chybou a GitHub ti pošle e-mail.
+Workflow se spouští každou hodinu (GitHub plánované běhy zpožďuje i o 2 hodiny). Samotný sběr proběhne jednou v každém časovém okně (Praha): **ráno 7–11, poledne 12–16, večer 18–22**. Ostatní hodinové běhy se hned ukončí a nic nezapisují. Ruční spuštění s volbou **force** sbírá hned, i mimo okno.
+
+Hodinové spouštění zajišťuje **cron-job.org** (volá GitHub API `workflow_dispatch`, každou hodinu v :17), protože GitHub vlastní plánované běhy často zahazuje. Vlastní `schedule` zůstává jako záloha; dvojí sběr nehrozí (běhy jdou za sebou a každé okno se sbírá jen jednou). Token pro cron-job.org je fine-grained, jen pro toto repo, oprávnění Actions: write, **platí do 30. 11. 2027**.
+
+## Upozornění na výpadky
+
+- Workflow skončí chybou (GitHub pošle e-mail), když selžou všechny placementy, nebo když **stejný placement** nevrací data (`error`/`empty`) **2 běhy po sobě**. Data se commitnou i tak.
+- cron-job.org pošle e-mail po 3 neúspěšných voláních za sebou (např. vypršelý token), po zotavení a když job vypne.
+- Dashboard ukazuje varování, když jsou data starší než 12 hodin, a stav každého placementu z posledního běhu.
+- Testy (`.github/workflows/tests.yml`) běží automaticky při každé změně kódu nebo konfigurace.
 
 ## Lokální spuštění
 
