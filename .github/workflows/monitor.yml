@@ -6,10 +6,16 @@ on:
     # rozhoduje skript: v každém okně (ráno 7-11, poledne 12-16, večer 18-22, Praha)
     # proběhne jednou denně, jinak se běh hned ukončí.
     - cron: "17 * * * *"
+  # Spouští se i zvenku (cron-job.org přes GitHub API, každou hodinu), protože GitHub
+  # plánované běhy často zahazuje. Bez parametrů platí stejná logika oken jako u schedule.
   workflow_dispatch:
     inputs:
       quick:
         description: "Rychlý test (max 5 načtení na placement, nic se nezapíše)"
+        type: boolean
+        default: false
+      force:
+        description: "Sbírat hned, i mimo časové okno"
         type: boolean
         default: false
 
@@ -38,7 +44,7 @@ jobs:
         run: |
           if [ "${{ inputs.quick }}" = "true" ]; then
             python monitor.py --quick --dry-run --force
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          elif [ "${{ inputs.force }}" = "true" ]; then
             python monitor.py --force
           else
             python monitor.py
