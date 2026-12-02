@@ -1,0 +1,27 @@
+name: Testy
+
+# Spustí testy (bez sítě) při každé změně kódu nebo konfigurace. Sběr dat to neovlivňuje.
+on:
+  push:
+    paths:
+      - "monitor.py"
+      - "tests/**"
+      - "config/**"
+      - "requirements.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q tests
