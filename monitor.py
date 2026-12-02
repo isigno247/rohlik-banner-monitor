@@ -25,6 +25,7 @@ import random
 import re
 import sys
 import time
+import unicodedata
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -253,8 +254,38 @@ def fetch_brands(product_ids: list[int]) -> dict[int, str]:
     return out
 
 
-def classify(nb: dict, brand_map: dict[int, str], house: set[str], overrides: list[dict]) -> tuple[str, str]:
-    """Vrátí (brand, advertiser_class). Třídy: house, endemic, near-endemic, non-endemic, unknown."""
+def norm_key(s: str) -> str:
+    """Normalizace pro porovnání značky s doménou: bez diakritiky, malá písmena, jen a-z0-9."""
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def known_brands(catalog: dict) -> dict[str, str]:
+    """Značky ověřené přes produkty (endemic/house) z katalogu => {norm_key: název}."""
+    out = {}
+    for r in catalog.values():
+        b = (r.get("brand") or "").strip()
+        if (r.get("advertiser_class") in ("endemic", "house") and r.get("click_type") != "external"
+                and b and not b.startswith("microsite:")):
+            out.setdefault(norm_key(b), b)
+    return out
+
+
+def brand_from_domain(host: str, known: dict[str, str]) -> str | None:
+    """milka.cz -> Milka, pokud Milka už známe jako značku prodávanou na Rohlíku."""
+    parts = [p for p in host.split(".") if p]
+    label = norm_key(parts[-2] if len(parts) >= 2 else host)
+    return known.get(label) if len(label) >= 3 else None
+
+
+def classify(nb: dict, brand_map: dict[int, str], house: set[str], overrides: list[dict],
+             known: dict[str, str] | None = None) -> tuple[str, str]:
+    """Vrátí (brand, advertiser_class). Třídy: house, endemic, near-endemic, non-endemic, unknown.
+
+    Pořadí: overrides.csv > značka produktů v banneru > externí doména (známá značka => endemic,
+    jinak non-endemic) > microsite bez produktů = unknown > ostatní interní odkazy = house.
+    Automaticky odvozené třídy u externích odkazů a microsite ukazuje dashboard v tabulce „K ověření“.
+    """
     ov = match_override(nb["link"], overrides)
     if ov:
         return ov
@@ -266,6 +297,9 @@ def classify(nb: dict, brand_map: dict[int, str], house: set[str], overrides: li
         return brand, "house" if brand.lower() in house else "endemic"
     if ct == "external":
         host = urlparse(nb["link"]).netloc.lower().removeprefix("www.")
+        brand = brand_from_domain(host, known or {})
+        if brand:
+            return brand, "house" if brand.lower() in house else "endemic"
         return host, "non-endemic"  # near-endemic jen ručně přes overrides.csv
     if ct == "microsite":
         slug = urlparse(nb["link"]).path.rstrip("/").split("/")[-1]
@@ -359,6 +393,14 @@ def run_slot(dt: datetime) -> str | None:
     return None
 
 
+PROBLEM_STATUSES = ("error", "empty")
+
+
+def last_status(runs: list[dict], placement: str) -> str | None:
+    rows = [r for r in runs if r.get("placement") == placement]
+    return rows[-1].get("status") if rows else None
+
+
 def slot_done(date: str, slot: str) -> bool:
     """True, když už dnes v tomto okně proběhl běh s daty (ok/fallback/empty)."""
     return any(r.get("date") == date and r.get("run_slot") == slot and r.get("status") in ("ok", "fallback", "empty")
@@ -382,7 +424,9 @@ def run(placements: list[str], quick: bool = False, dry_run: bool = False, force
     slot = slot or "mimo_okno"
     house, overrides = load_house_brands(), load_overrides()
 
+    prev_runs = read_csv(DATA_DIR / "runs.csv")
     catalog = {r["banner_id"]: r for r in read_csv(DATA_DIR / "banner_catalog.csv")}
+    known = known_brands(catalog)
     obs_rows, run_rows, summary = [], [], []
     ok_placements = 0
 
@@ -403,7 +447,7 @@ def run(placements: list[str], quick: bool = False, dry_run: bool = False, force
                 if cached and cached.get("brand") and not match_override(nb["link"], overrides):
                     out[bid] = (cached["brand"], cached["advertiser_class"])
                 else:
-                    out[bid] = classify(nb, bmap, house, overrides)
+                    out[bid] = classify(nb, bmap, house, overrides, known)
             return out
 
         labels = label(res)
@@ -470,6 +514,14 @@ def run(placements: list[str], quick: bool = False, dry_run: bool = False, force
 
     if ok_placements == 0:
         print("CHYBA: žádný placement nevrátil data (blokace IP? změna API?)", file=sys.stderr)
+        return 1
+    # Jeden rozbitý placement nesmí projít potichu: chyba/prázdná odpověď 2 běhy po sobě => běh selže
+    # (GitHub pošle e-mail o neúspěšném workflow). Data se i tak commitnou.
+    persistent = [r["placement"] for r in run_rows
+                  if r["status"] in PROBLEM_STATUSES and last_status(prev_runs, r["placement"]) in PROBLEM_STATUSES]
+    if persistent and not dry_run:
+        print(f"CHYBA: placement {', '.join(persistent)} nevrací data 2 běhy po sobě "
+              "(změna API? blokace?). Zkontroluj runs.csv.", file=sys.stderr)
         return 1
     return 0
 
