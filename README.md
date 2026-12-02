@@ -61,7 +61,7 @@ Hodinové spouštění zajišťuje **cron-job.org** (volá GitHub API `workflow_
 
 - Workflow skončí chybou (GitHub pošle e-mail), když selžou všechny placementy, nebo když **stejný placement** nevrací data (`error`/`empty`) **2 běhy po sobě**. Data se commitnou i tak.
 - cron-job.org pošle e-mail po 3 neúspěšných voláních za sebou (např. vypršelý token), po zotavení a když job vypne.
-- Dashboard ukazuje varování, když jsou data starší než 12 hodin, a stav každého placementu z posledního běhu.
+- Dashboard ukazuje varování, když je poslední běh v datech starší než 20 hodin (noční mezera mezi sběry je kolem 13 h), a stav každého placementu z posledního běhu.
 - Testy (`.github/workflows/tests.yml`) běží automaticky při každé změně kódu nebo konfigurace.
 
 ## Lokální spuštění
