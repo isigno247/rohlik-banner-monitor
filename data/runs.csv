@@ -89,3 +89,7 @@ date,run_ts,run_slot,placement,samples,unique_banners,unique_brands_excl_house,h
 2026-12-08,2026-12-08T12:17:21+01:00,poledne,search_btf,15,7,0,1.000,fallback,1,0,
 2026-12-08,2026-12-08T12:17:21+01:00,poledne,cart_review,16,6,0,1.000,fallback,1,0,
 2026-12-08,2026-12-08T12:17:21+01:00,poledne,recipe_detail,15,3,0,1.000,fallback,1,0,
+2026-12-08,2026-12-08T18:17:32+01:00,vecer,homepage,64,26,22,0.000,ok,1,0,
+2026-12-08,2026-12-08T18:17:32+01:00,vecer,search_btf,15,8,0,1.000,fallback,1,0,
+2026-12-08,2026-12-08T18:17:32+01:00,vecer,cart_review,15,5,0,1.000,fallback,1,0,
+2026-12-08,2026-12-08T18:17:32+01:00,vecer,recipe_detail,10,2,0,1.000,fallback,0,5,HTTP 429 na /api/v1/recipe-detail-banners (pravděpodobně Cloudflare/bot ochrana)
