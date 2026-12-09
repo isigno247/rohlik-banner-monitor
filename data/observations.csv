@@ -1183,3 +1183,48 @@ date,run_ts,run_slot,placement,banner_id,brand,advertiser_class,click_type,forma
 2026-12-09,2026-12-09T07:17:28+01:00,rano,recipe_detail,72098,Kitchin,house,product_page,static,0,8,6,15,0.533,fallback
 2026-12-09,2026-12-09T07:17:28+01:00,rano,recipe_detail,74165,Yutto,house,product_page,static,0,12,3,15,0.800,fallback
 2026-12-09,2026-12-09T07:17:28+01:00,rano,recipe_detail,73311,Yutto,house,product_page,static,0,10,6,15,0.667,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81743,Lotus Biscoff,endemic,product_page,static,0,6,2,61,0.098,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,80155,Dr.Oetker,endemic,microsite,static,0,11,6,61,0.180,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,80272,Hellmann's,endemic,microsite,static,0,15,2,61,0.246,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81751,Merhautovo pekařství,endemic,microsite,static,0,16,5,61,0.262,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,79434,Pilsner Urquell,endemic,product_page,static,0,12,2,61,0.197,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81392,moneta.cz,non-endemic,external,static,0,9,3,61,0.148,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81726,Živina,endemic,microsite,static,0,5,2,61,0.082,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,78580,Lipton,endemic,microsite,static,0,9,1,61,0.148,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81218,Finish,endemic,microsite,static,0,13,1,61,0.213,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81548,BIG BOY,endemic,product_page,static,0,12,3,61,0.197,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,80574,Znojmia,endemic,microsite,static,0,10,4,61,0.164,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81049,Pepsi,endemic,microsite,static,0,11,3,61,0.180,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81192,Magnesia,endemic,microsite,static,0,8,0,61,0.131,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,79937,Dublin Dairy,endemic,product_page,static,0,14,1,61,0.230,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,75775,UniCredit Bank,non-endemic,external,static,1,9,4,61,0.148,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,80769,Veselá kráva,endemic,microsite,static,0,10,3,61,0.164,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81088,Vilgain,endemic,microsite,static,0,5,0,61,0.082,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,79172,Elmex,endemic,microsite,static,0,8,2,61,0.131,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,77567,FeelEco,endemic,microsite,static,0,14,4,61,0.230,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,79171,Elmex,endemic,microsite,static,0,6,1,61,0.098,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,77979,Fino,endemic,product_page,static,0,11,4,61,0.180,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,81742,Lotus Biscoff,endemic,product_page,static,0,3,1,61,0.049,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,80606,Norský losos (Norwegian Seafood Council),near-endemic,microsite,static,0,7,2,61,0.115,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,79966,Visa,non-endemic,external,static,1,10,2,61,0.164,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,80635,Dr.Oetker,endemic,microsite,static,0,6,3,61,0.098,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,homepage,80636,Dr.Oetker,endemic,microsite,static,0,4,0,61,0.066,ok
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,72094,Kitchin,house,product_page,static,0,15,1,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,74161,Yutto,house,product_page,static,0,15,4,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,81288,Kitchin,house,product_page,static,0,15,2,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,75210,Pappudia,house,product_page,static,0,15,3,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,80698,Yutto,house,product_page,static,0,15,2,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,72340,Kitchin,house,product,static,0,15,3,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,80965,Kitchin,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,62245,Miil,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,search_btf,61529,Miil,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,cart_review,73309,Yutto,house,product_page,static,0,23,7,23,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,cart_review,72096,Kitchin,house,product_page,static,0,23,7,23,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,cart_review,74163,Yutto,house,product_page,static,0,23,9,23,1.000,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,cart_review,80701,Yutto,house,product_page,static,0,6,0,23,0.261,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,cart_review,81290,Kitchin,house,product_page,static,0,7,0,23,0.304,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,cart_review,80967,Kitchin,house,product_page,static,0,5,0,23,0.217,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,cart_review,81408,Kitchin,house,product_page,static,0,5,0,23,0.217,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,recipe_detail,73311,Yutto,house,product_page,static,0,12,5,15,0.800,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,recipe_detail,74165,Yutto,house,product_page,static,0,10,4,15,0.667,fallback
+2026-12-09,2026-12-09T12:17:28+01:00,poledne,recipe_detail,72098,Kitchin,house,product_page,static,0,8,6,15,0.533,fallback
