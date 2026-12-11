@@ -1,5 +1,6 @@
 banner_id,placement,brand,advertiser_class,click_type,format,tracking_pixel,link,product_ids,image,first_seen,last_seen
 72096,cart_review,Kitchin,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-72096,1481949 1481950,https://cdn.rohlik.cz/smp/72096/banner/image/1789019522793-a8685e5a.png,2026-11-30,2026-12-11
+72102,cart_review,Kitchin,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-72102,1481736 1481737 1481738,https://cdn.rohlik.cz/smp/72102/banner/image/1789019233964-aea62758.png,2026-12-11,2026-12-11
 73309,cart_review,Yutto,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-73309,1480435 1480437 1480439 1480436,https://cdn.rohlik.cz/smp/73309/banner/image/1786703651488-4d5cc583.jpg,2026-11-30,2026-12-11
 74163,cart_review,Yutto,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-74163,1483196 1483197,https://cdn.rohlik.cz/smp/74163/banner/image/1787742763893-d781df6a.png,2026-11-30,2026-12-11
 77569,cart_review,FeelEco,endemic,microsite,static,0,/tema/feeleco-2026,1463694 1360937 1480601 1381419 1360911 1463692 1339033 1468544 1360907 1480602 1484441 1458149 1361093 1361091 1438674 1360971 1381383 1360897 1361039 1463690 1470838 1360917 1463689 1470839 1361023 1480600 1361053 1463693 1463691 1442749 1360817,https://cdn.rohlik.cz/smp/77569/banner/image/1792142068361-4d27984d.jpg,2026-12-02,2026-12-06
@@ -89,6 +90,7 @@ banner_id,placement,brand,advertiser_class,click_type,format,tracking_pixel,link
 61529,search_btf,Miil,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-61529,1475999 1476000 1476001 1476002,https://cdn.rohlik.cz/smp/61529/banner/image/1770631584358.png,2026-11-30,2026-12-11
 62245,search_btf,Miil,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-62245,1478747 1478748,https://cdn.rohlik.cz/smp/62245/banner/image/1770631547555.png,2026-11-30,2026-12-11
 72094,search_btf,Kitchin,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-72094,1481949 1481950,https://cdn.rohlik.cz/smp/72094/banner/image/1789019498887-87caa423.png,2026-11-30,2026-12-11
+72100,search_btf,Kitchin,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-72100,1481736 1481737 1481738,https://cdn.rohlik.cz/smp/72100/banner/image/1789019205480-82fe77f5.png,2026-12-11,2026-12-11
 72340,search_btf,Kitchin,house,product,static,0,https://www.rohlik.cz/1481948,1481948,https://cdn.rohlik.cz/smp/72340/banner/image/1789020504981-aff5a23d.png,2026-11-30,2026-12-11
 74161,search_btf,Yutto,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-74161,1483196 1483197,https://cdn.rohlik.cz/smp/74161/banner/image/1787742736632-efe94f11.png,2026-11-30,2026-12-11
 75210,search_btf,Pappudia,house,product_page,static,0,https://www.rohlik.cz/tema/product-page-75210,1482564,https://cdn.rohlik.cz/smp/75210/banner/image/1789388039608-7511e8f5.png,2026-11-30,2026-12-11
