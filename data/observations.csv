@@ -2393,3 +2393,48 @@ date,run_ts,run_slot,placement,banner_id,brand,advertiser_class,click_type,forma
 2026-12-17,2026-12-17T18:14:41+01:00,vecer,recipe_detail,74165,Yutto,house,product_page,static,0,14,11,16,0.875,fallback
 2026-12-17,2026-12-17T18:14:41+01:00,vecer,recipe_detail,73311,Yutto,house,product_page,static,0,10,3,16,0.625,fallback
 2026-12-17,2026-12-17T18:14:41+01:00,vecer,recipe_detail,72098,Kitchin,house,product_page,static,0,8,2,16,0.500,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,82071,Rauch,endemic,product_page,static,0,9,3,47,0.191,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,82294,UGO,endemic,microsite,static,0,11,1,47,0.234,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,77818,Mlynářova mouka,endemic,microsite,static,0,8,2,47,0.170,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,79434,Pilsner Urquell,endemic,product_page,static,0,8,2,47,0.170,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,81751,Merhautovo pekařství,endemic,microsite,static,0,13,5,47,0.277,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80636,Dr.Oetker,endemic,microsite,static,0,7,0,47,0.149,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80527,Guinness,endemic,product_page,static,0,4,0,47,0.085,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,82339,Bohemilk,endemic,microsite,static,0,6,4,47,0.128,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80667,Hame,endemic,microsite,static,0,7,1,47,0.149,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80635,Dr.Oetker,endemic,microsite,static,0,4,2,47,0.085,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,77979,Fino,endemic,product_page,static,0,9,4,47,0.191,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,79966,Visa,non-endemic,external,static,1,9,2,47,0.191,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80526,Guinness,endemic,product_page,static,0,3,0,47,0.064,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80528,Guinness,endemic,product_page,static,0,3,0,47,0.064,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80487,Chodura,endemic,product_page,static,0,9,1,47,0.191,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,81192,Magnesia,endemic,microsite,static,0,12,2,47,0.255,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,82539,Coca-Cola,endemic,microsite,static,0,12,4,47,0.255,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80606,Norský losos (Norwegian Seafood Council),near-endemic,microsite,static,0,9,4,47,0.191,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,78580,Lipton,endemic,microsite,static,0,6,1,47,0.128,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,81726,Živina,endemic,microsite,static,0,7,2,47,0.149,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,80272,Hellmann's,endemic,microsite,static,0,5,0,47,0.106,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,81436,Old Amsterdam,endemic,product_page,static,0,8,1,47,0.170,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,77567,FeelEco,endemic,microsite,static,0,5,2,47,0.106,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,81049,Pepsi,endemic,microsite,static,0,9,4,47,0.191,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,81406,Kitchin,house,product_page,static,0,16,2,17,0.941,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,82828,Yutto,house,product_page,static,0,13,0,17,0.765,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,82768,Yutto,house,product_page,static,0,15,1,17,0.882,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,82781,Yutto,house,product_page,static,0,13,1,17,0.765,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,74161,Yutto,house,product_page,static,0,15,1,17,0.882,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,82729,Miil,house,product_page,static,0,15,0,17,0.882,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,72100,Kitchin,house,product_page,static,0,13,3,17,0.765,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,72094,Kitchin,house,product_page,static,0,14,2,17,0.824,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,82500,Kitchin,house,product_page,static,0,9,1,17,0.529,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,82748,Kitchin,house,product_page,static,0,13,2,17,0.765,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,72340,Kitchin,house,product,static,0,13,1,17,0.765,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,80965,Kitchin,house,product_page,static,0,12,2,17,0.706,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,80698,Yutto,house,product_page,static,0,9,1,17,0.529,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,cart_review,79967,Visa,non-endemic,external,static,1,15,15,15,1.000,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,cart_review,72102,Kitchin,house,product_page,static,0,11,0,15,0.733,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,cart_review,74163,Yutto,house,product_page,static,0,13,0,15,0.867,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,cart_review,73309,Yutto,house,product_page,static,0,15,0,15,1.000,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,cart_review,72096,Kitchin,house,product_page,static,0,6,0,15,0.400,ok
+2026-12-18,2026-12-18T07:17:22+01:00,rano,recipe_detail,74165,Yutto,house,product_page,static,0,10,8,15,0.667,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,recipe_detail,72098,Kitchin,house,product_page,static,0,11,2,15,0.733,fallback
+2026-12-18,2026-12-18T07:17:22+01:00,rano,recipe_detail,73311,Yutto,house,product_page,static,0,9,5,15,0.600,fallback

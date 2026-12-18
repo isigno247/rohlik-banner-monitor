@@ -201,3 +201,7 @@ date,run_ts,run_slot,placement,samples,unique_banners,unique_brands_excl_house,h
 2026-12-17,2026-12-17T18:14:41+01:00,vecer,search_btf,15,13,0,1.000,fallback,1,0,
 2026-12-17,2026-12-17T18:14:41+01:00,vecer,cart_review,15,4,0,1.000,fallback,1,0,
 2026-12-17,2026-12-17T18:14:41+01:00,vecer,recipe_detail,16,3,0,1.000,fallback,1,0,
+2026-12-18,2026-12-18T07:17:22+01:00,rano,homepage,47,24,21,0.000,ok,1,0,
+2026-12-18,2026-12-18T07:17:22+01:00,rano,search_btf,17,13,0,1.000,fallback,1,0,
+2026-12-18,2026-12-18T07:17:22+01:00,rano,cart_review,15,5,1,0.750,ok,1,0,
+2026-12-18,2026-12-18T07:17:22+01:00,rano,recipe_detail,15,3,0,1.000,fallback,1,0,
