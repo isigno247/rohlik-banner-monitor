@@ -2814,3 +2814,34 @@ date,run_ts,run_slot,placement,banner_id,brand,advertiser_class,click_type,forma
 2026-12-21,2026-12-21T07:17:26+01:00,rano,recipe_detail,74165,Yutto,house,product_page,static,0,6,4,15,0.400,fallback
 2026-12-21,2026-12-21T07:17:26+01:00,rano,recipe_detail,73311,Yutto,house,product_page,static,0,13,6,15,0.867,fallback
 2026-12-21,2026-12-21T07:17:26+01:00,rano,recipe_detail,72098,Kitchin,house,product_page,static,0,11,5,15,0.733,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,82339,Bohemilk,endemic,microsite,static,0,24,4,37,0.649,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,83079,Coca-Cola,endemic,microsite,static,0,25,8,37,0.676,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,79966,Visa,non-endemic,external,static,1,20,3,37,0.541,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,81436,Old Amsterdam,endemic,product_page,static,0,11,2,37,0.297,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,79434,Pilsner Urquell,endemic,product_page,static,0,23,8,37,0.622,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,81751,Merhautovo pekařství,endemic,microsite,static,0,21,5,37,0.568,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,80606,Norský losos (Norwegian Seafood Council),near-endemic,microsite,static,0,7,1,37,0.189,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,homepage,82571,Cif,endemic,microsite,static,0,17,6,37,0.459,ok
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,72094,Kitchin,house,product_page,static,0,15,7,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,82719,Yutto,house,product_page,static,0,15,3,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,72100,Kitchin,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,74161,Yutto,house,product_page,static,0,15,3,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,72340,Kitchin,house,product,static,0,15,2,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,82828,Yutto,house,product_page,static,0,3,0,15,0.200,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,62245,Miil,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,83024,Moddia,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,search_btf,61529,Miil,house,product_page,static,0,15,0,15,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,73309,Yutto,house,product_page,static,0,26,9,26,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,74163,Yutto,house,product_page,static,0,26,11,26,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,72102,Kitchin,house,product_page,static,0,26,6,26,1.000,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,82749,Kitchin,house,product_page,static,0,4,0,26,0.154,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,82830,Yutto,house,product_page,static,0,4,0,26,0.154,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,81290,Kitchin,house,product_page,static,0,5,0,26,0.192,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,80701,Yutto,house,product_page,static,0,2,0,26,0.077,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,80967,Kitchin,house,product_page,static,0,4,0,26,0.154,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,82783,Yutto,house,product_page,static,0,3,0,26,0.115,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,82721,Yutto,house,product_page,static,0,1,0,26,0.038,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,cart_review,82502,Kitchin,house,product_page,static,0,3,0,26,0.115,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,recipe_detail,74165,Yutto,house,product_page,static,0,7,4,15,0.467,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,recipe_detail,73311,Yutto,house,product_page,static,0,14,7,15,0.933,fallback
+2026-12-21,2026-12-21T12:17:37+01:00,poledne,recipe_detail,72098,Kitchin,house,product_page,static,0,9,4,15,0.600,fallback
