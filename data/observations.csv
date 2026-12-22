@@ -2867,3 +2867,28 @@ date,run_ts,run_slot,placement,banner_id,brand,advertiser_class,click_type,forma
 2026-12-21,2026-12-21T18:17:32+01:00,vecer,cart_review,80967,Kitchin,house,product_page,static,0,5,0,17,0.294,fallback
 2026-12-21,2026-12-21T18:17:32+01:00,vecer,recipe_detail,72098,Kitchin,house,product_page,static,0,15,7,15,1.000,fallback
 2026-12-21,2026-12-21T18:17:32+01:00,vecer,recipe_detail,73311,Yutto,house,product_page,static,0,15,8,15,1.000,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,homepage,82339,Bohemilk,endemic,microsite,static,0,21,1,33,0.636,ok
+2026-12-22,2026-12-22T07:17:41+01:00,rano,homepage,80606,Norský losos (Norwegian Seafood Council),near-endemic,microsite,static,0,21,10,33,0.636,ok
+2026-12-22,2026-12-22T07:17:41+01:00,rano,homepage,81436,Old Amsterdam,endemic,product_page,static,0,23,7,33,0.697,ok
+2026-12-22,2026-12-22T07:17:41+01:00,rano,homepage,79434,Pilsner Urquell,endemic,product_page,static,0,22,5,33,0.667,ok
+2026-12-22,2026-12-22T07:17:41+01:00,rano,homepage,79966,Visa,non-endemic,external,static,1,22,5,33,0.667,ok
+2026-12-22,2026-12-22T07:17:41+01:00,rano,homepage,82571,Cif,endemic,microsite,static,0,23,5,33,0.697,ok
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,82719,Yutto,house,product_page,static,0,15,2,16,0.938,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,82781,Yutto,house,product_page,static,0,15,1,16,0.938,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,72094,Kitchin,house,product_page,static,0,15,2,16,0.938,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,80698,Yutto,house,product_page,static,0,15,2,16,0.938,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,82828,Yutto,house,product_page,static,0,14,0,16,0.875,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,82748,Kitchin,house,product_page,static,0,15,3,16,0.938,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,80965,Kitchin,house,product_page,static,0,14,1,16,0.875,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,72340,Kitchin,house,product,static,0,14,0,16,0.875,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,82500,Kitchin,house,product_page,static,0,14,0,16,0.875,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,74161,Yutto,house,product_page,static,0,16,3,16,1.000,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,72100,Kitchin,house,product_page,static,0,11,2,16,0.688,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,search_btf,81288,Kitchin,house,product_page,static,0,2,0,16,0.125,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,cart_review,73309,Yutto,house,product_page,static,0,15,6,15,1.000,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,cart_review,74163,Yutto,house,product_page,static,0,15,2,15,1.000,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,cart_review,72102,Kitchin,house,product_page,static,0,15,5,15,1.000,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,cart_review,72096,Kitchin,house,product_page,static,0,15,2,15,1.000,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,recipe_detail,72098,Kitchin,house,product_page,static,0,6,5,10,0.600,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,recipe_detail,73311,Yutto,house,product_page,static,0,8,2,10,0.800,fallback
+2026-12-22,2026-12-22T07:17:41+01:00,rano,recipe_detail,74165,Yutto,house,product_page,static,0,6,3,10,0.600,fallback
