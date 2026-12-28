@@ -3568,3 +3568,34 @@ date,run_ts,run_slot,placement,banner_id,brand,advertiser_class,click_type,forma
 2026-12-28,2026-12-28T12:17:36+01:00,poledne,recipe_detail,74165,Yutto,house,product_page,static,0,11,8,15,0.733,fallback
 2026-12-28,2026-12-28T12:17:36+01:00,poledne,recipe_detail,72098,Kitchin,house,product_page,static,0,10,3,15,0.667,fallback
 2026-12-28,2026-12-28T12:17:36+01:00,poledne,recipe_detail,73311,Yutto,house,product_page,static,0,9,4,15,0.600,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,82246,Mattoni,endemic,product_page,static,0,13,3,34,0.382,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,81436,Old Amsterdam,endemic,product_page,static,0,23,7,34,0.676,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,82489,Schweppes,endemic,product_page,static,0,23,5,34,0.676,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,79966,Visa,non-endemic,external,static,1,24,9,34,0.706,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,82571,Cif,endemic,microsite,static,0,16,3,34,0.471,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,82247,Mattoni,endemic,product_page,static,0,11,2,34,0.324,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,80606,Norský losos (Norwegian Seafood Council),near-endemic,microsite,static,0,6,2,34,0.176,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,homepage,82294,UGO,endemic,microsite,static,0,20,3,34,0.588,ok
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82500,Kitchin,house,product_page,static,0,10,1,17,0.588,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82719,Yutto,house,product_page,static,0,8,0,17,0.471,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,74161,Yutto,house,product_page,static,0,11,0,17,0.647,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82748,Kitchin,house,product_page,static,0,10,0,17,0.588,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82828,Yutto,house,product_page,static,0,13,0,17,0.765,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82781,Yutto,house,product_page,static,0,10,2,17,0.588,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82768,Yutto,house,product_page,static,0,13,3,17,0.765,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,72100,Kitchin,house,product_page,static,0,11,0,17,0.647,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,80698,Yutto,house,product_page,static,0,11,2,17,0.647,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,80965,Kitchin,house,product_page,static,0,11,0,17,0.647,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,81406,Kitchin,house,product_page,static,0,10,1,17,0.588,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,72340,Kitchin,house,product,static,0,11,1,17,0.647,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,72094,Kitchin,house,product_page,static,0,11,2,17,0.647,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82400,Yutto,house,product_page,static,0,9,1,17,0.529,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,81288,Kitchin,house,product_page,static,0,11,2,17,0.647,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,search_btf,82729,Miil,house,product_page,static,0,10,2,17,0.588,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,cart_review,72096,Kitchin,house,product_page,static,0,15,3,15,1.000,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,cart_review,72102,Kitchin,house,product_page,static,0,15,2,15,1.000,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,cart_review,73309,Yutto,house,product_page,static,0,15,6,15,1.000,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,cart_review,74163,Yutto,house,product_page,static,0,15,4,15,1.000,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,recipe_detail,73311,Yutto,house,product_page,static,0,12,8,15,0.800,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,recipe_detail,74165,Yutto,house,product_page,static,0,8,2,15,0.533,fallback
+2026-12-28,2026-12-28T18:17:29+01:00,vecer,recipe_detail,72098,Kitchin,house,product_page,static,0,10,5,15,0.667,fallback
