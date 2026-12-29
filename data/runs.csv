@@ -337,3 +337,7 @@ date,run_ts,run_slot,placement,samples,unique_banners,unique_brands_excl_house,h
 2026-12-29,2026-12-29T07:17:45+01:00,rano,search_btf,15,16,0,1.000,fallback,1,0,
 2026-12-29,2026-12-29T07:17:45+01:00,rano,cart_review,15,5,1,0.750,ok,1,0,
 2026-12-29,2026-12-29T07:17:45+01:00,rano,recipe_detail,10,3,0,1.000,fallback,0,5,HTTP 429 na /api/v1/recipe-detail-banners (pravděpodobně Cloudflare/bot ochrana)
+2026-12-29,2026-12-29T12:17:27+01:00,poledne,homepage,35,6,5,0.000,ok,1,0,
+2026-12-29,2026-12-29T12:17:27+01:00,poledne,search_btf,15,13,0,1.000,fallback,1,0,
+2026-12-29,2026-12-29T12:17:27+01:00,poledne,cart_review,15,4,0,1.000,fallback,1,0,
+2026-12-29,2026-12-29T12:17:27+01:00,poledne,recipe_detail,15,3,0,1.000,fallback,1,0,
