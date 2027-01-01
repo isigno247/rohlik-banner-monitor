@@ -377,3 +377,7 @@ date,run_ts,run_slot,placement,samples,unique_banners,unique_brands_excl_house,h
 2027-01-01,2027-01-01T12:17:20+01:00,poledne,search_btf,15,16,0,1.000,fallback,1,0,
 2027-01-01,2027-01-01T12:17:20+01:00,poledne,cart_review,18,16,0,1.000,fallback,1,0,
 2027-01-01,2027-01-01T12:17:20+01:00,poledne,recipe_detail,27,15,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T18:17:20+01:00,vecer,homepage,53,16,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T18:17:20+01:00,vecer,search_btf,17,15,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T18:17:20+01:00,vecer,cart_review,21,16,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T18:17:20+01:00,vecer,recipe_detail,30,16,0,1.000,fallback,1,0,
