@@ -373,3 +373,7 @@ date,run_ts,run_slot,placement,samples,unique_banners,unique_brands_excl_house,h
 2027-01-01,2027-01-01T07:17:23+01:00,rano,search_btf,17,18,1,0.947,ok,1,0,
 2027-01-01,2027-01-01T07:17:23+01:00,rano,cart_review,18,8,8,0.000,ok,1,0,
 2027-01-01,2027-01-01T07:17:23+01:00,rano,recipe_detail,46,17,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T12:17:20+01:00,poledne,homepage,41,16,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T12:17:20+01:00,poledne,search_btf,15,16,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T12:17:20+01:00,poledne,cart_review,18,16,0,1.000,fallback,1,0,
+2027-01-01,2027-01-01T12:17:20+01:00,poledne,recipe_detail,27,15,0,1.000,fallback,1,0,
